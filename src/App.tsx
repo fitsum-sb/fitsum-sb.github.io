@@ -427,9 +427,6 @@ function App() {
                   <SocialIcon name="scholar" />
                 </a>
               </div>
-              <a className="profile-email" href="mailto:fsb5110@psu.edu">
-                fsb5110@psu.edu
-              </a>
             </aside>
           </div>
         </section>
