@@ -195,7 +195,7 @@ export const updates = [
   },
   {
     date: "Sep 2025",
-    text: "Presented my full paper at the IEEE International Symposium on Technology and Society (ISTAS'25).",
+    text: "Presented my paper at the IEEE International Symposium on Technology and Society (ISTAS'25).",
     href: "https://ieeexplore.ieee.org/document/11269615",
   },
 ];
