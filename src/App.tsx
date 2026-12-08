@@ -322,7 +322,7 @@ function App() {
           <header className="about-heading">
             <h1 id="about-heading">Fitsum S. Beyene</h1>
             <p className="about-subtitle">
-              Computer vision, multimodal AI, and human–AI interaction.
+              Computer vision, Multimodal AI, and Human–AI interaction.
             </p>
           </header>
           <div className="about-layout">
